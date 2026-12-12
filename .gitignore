@@ -1,0 +1,6 @@
+work/
+transcript
+vsim.wlf
+drr.vcd
+drr_sim
+*.log
